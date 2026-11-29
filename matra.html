@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>मात्रा | TinyTutor</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body><header>
+  <div class="bar">
+    <a class="brand" href="index.html"><i>T</i> TinyTutor</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html#subjects" data-en="Subjects" data-hi="विषय">Subjects</a><a href="classes.html" data-en="Class 1–12" data-hi="कक्षा 1–12">Class 1–12</a>
+      <a href="index.html#fun" data-en="Fun Zone" data-hi="मस्ती">Fun Zone</a>
+      <a href="index.html#quiz" data-en="Daily Quiz" data-hi="आज का क्विज़">Daily Quiz</a>
+      <a href="index.html#parents" data-en="Parents" data-hi="माता-पिता">Parents</a>
+    </nav>
+    <div class="actions">
+      <button class="lang" id="langBtn" aria-label="Switch language">हिं / EN</button>
+      <button class="btn alt sm" data-open="loginDlg" data-en="Log in" data-hi="लॉग इन">Log in</button>
+      <button class="btn sm" data-open="signupDlg" data-en="Sign up" data-hi="साइन अप">Sign up</button>
+    </div>
+  </div>
+</header><main><section class="phero"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> / <a href="hindi.html">Hindi</a> / मात्रा</p><h1 style="text-decoration-color:var(--tang)">मात्रा सीखो</h1></div></section><section style="padding-top:20px"><div class="wrap"><p class="sub" style="max-width:60ch">व्यंजन के साथ स्वर की मात्रा जुड़ने से नए अक्षर बनते हैं। कार्ड पर टैप करो और सुनो।</p><div class="sec"><h2>मात्राएँ</h2><div class="lgrid" id="matra"></div></div><div class="sec"><h2>छोटा क्विज़</h2><div class="panel" id="qz"></div></div></div></section></main><footer>
+  <div class="wrap">
+    <div><strong class="brand">TinyTutor</strong><p>Learning that feels like play.</p></div>
+    <div><a href="index.html#subjects">Subjects</a><a href="index.html#fun">Fun Zone</a><a href="index.html#quiz">Daily Quiz</a></div>
+    <div><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy policy</a><a href="privacy.html">Terms</a></div>
+    <p class="copy">© 2026 TinyTutor. Made for curious kids.</p>
+  </div>
+</footer><!-- SIGN UP (parent) -->
+<dialog id="signupDlg" aria-labelledby="suT">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h2 id="suT">Parent sign up</h2>
+  <!-- BACKEND TODO: POST to /api/auth/register -->
+  <form id="signupForm">
+    <label>Your name<input type="text" name="name" required autocomplete="name"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Mobile (optional)<input type="tel" name="mobile" autocomplete="tel"></label>
+    <label>Password<input type="password" name="password" minlength="8" required autocomplete="new-password"></label>
+    <label class="check"><input type="checkbox" required> I am the parent or guardian and I agree to the Terms and Privacy Policy.</label>
+    <button class="btn" type="submit">Create account</button>
+  </form>
+  <p class="swap">Already have an account? <button data-swap="loginDlg">Log in</button></p>
+</dialog>
+
+<!-- LOGIN (parent) -->
+<dialog id="loginDlg" aria-labelledby="liT">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h2 id="liT">Welcome back</h2>
+  <!-- BACKEND TODO: POST to /api/auth/login -->
+  <form id="loginForm">
+    <label>Email or mobile<input type="text" name="id" required autocomplete="username"></label>
+    <label>Password<input type="password" name="password" required autocomplete="current-password"></label>
+    <p class="swap" style="text-align:right;margin-top:8px"><button type="button">Forgot password?</button></p>
+    <button class="btn" type="submit">Log in</button>
+  </form>
+  <p class="swap">New here? <button data-swap="signupDlg">Create an account</button></p>
+</dialog>
+
+<!-- WHO IS LEARNING (child profile select) -->
+<dialog id="profileDlg" aria-labelledby="pfT">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h2 id="pfT">Who is learning today?</h2>
+  <!-- BACKEND TODO: load child profiles from /api/children -->
+  <div class="profiles">
+    <button class="prof"><span style="background:var(--sun)">🦁</span>Aarav</button>
+    <button class="prof"><span style="background:var(--coral)">🐰</span>Anaya</button>
+    <button class="prof"><span style="background:var(--sky)">＋</span>Add child</button>
+  </div>
+</dialog>
+
+<script>window.QUIZ=[["क + ा = ?",["का","कि","की","कु"],0],["क + ि = ?",["का","कि","कु","के"],1],["‘चूहा’ में कौन सी मात्रा है?",["ु","ू","े","ो"],1],["‘सेब’ में कौन सी मात्रा है?",["े","ै","ो","ौ"],0],["क + ो = ?",["कै","को","कौ","के"],1]]</script><script>window.LC={"dir": "matra", "vl": "hi", "vlang": "hi-IN", "note": "इस डिवाइस पर हिंदी आवाज़ नहीं मिली। settings में Hindi text-to-speech जोड़ें।", "prev": "◀ पीछे", "next": "आगे ▶", "listen": "सुनो", "grids": {"m": "matra"}};window.LD=[["m", "का", "कान", "👂", "क + ा = का", "आ की मात्रा (ा)। का से कान। कान से हम सुनते हैं।", "क में आ की मात्रा लगाने से का बनता है।"], ["m", "कि", "किताब", "📖", "क + ि = कि", "इ की मात्रा (ि)। कि से किताब। किताब में कहानियाँ होती हैं।", "क में इ की मात्रा लगाने से कि बनता है।"], ["m", "ची", "चीता", "🐆", "च + ी = ची", "ई की मात्रा (ी)। ची से चीता। चीता बहुत तेज़ दौड़ता है।", "च में ई की मात्रा लगाने से ची बनता है।"], ["m", "कु", "कुत्ता", "🐕", "क + ु = कु", "उ की मात्रा (ु)। कु से कुत्ता। कुत्ता हमारा दोस्त है।", "क में उ की मात्रा लगाने से कु बनता है।"], ["m", "चू", "चूहा", "🐭", "च + ू = चू", "ऊ की मात्रा (ू)। चू से चूहा। चूहा छोटा सा जानवर है।", "च में ऊ की मात्रा लगाने से चू बनता है।"], ["m", "से", "सेब", "🍎", "स + े = से", "ए की मात्रा (े)। से से सेब। सेब लाल और मीठा होता है।", "स में ए की मात्रा लगाने से से बनता है।"], ["m", "कै", "कैंची", "✂️", "क + ै = कै", "ऐ की मात्रा (ै)। कै से कैंची। कैंची से काग़ज़ कटता है।", "क में ऐ की मात्रा लगाने से कै बनता है।"], ["m", "मो", "मोर", "🦚", "म + ो = मो", "ओ की मात्रा (ो)। मो से मोर। मोर के सुंदर पंख होते हैं।", "म में ओ की मात्रा लगाने से मो बनता है।"], ["m", "कौ", "कौआ", "🐦", "क + ौ = कौ", "औ की मात्रा (ौ)। कौ से कौआ। कौआ काले रंग का होता है।", "क में औ की मात्रा लगाने से कौ बनता है।"], ["m", "बं", "बंदर", "🐒", "ब + ं = बं", "अं की मात्रा (ं)। बं से बंदर। बंदर पेड़ पर कूदता है।", "ब में अं की मात्रा लगाने से बं बनता है।"], ["m", "छः", "छः", "6️⃣", "छ + ः = छः", "अः की मात्रा (ः)। छः यानी 6। छः के बाद सात आता है।", "छ में अः की मात्रा लगाने से छः बनता है।"]];</script><script src="lesson.js"></script><script src="script.js"></script></body></html>

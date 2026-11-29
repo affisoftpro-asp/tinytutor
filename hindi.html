@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hindi | TinyTutor</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body><header>
+  <div class="bar">
+    <a class="brand" href="index.html"><i>T</i> TinyTutor</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html#subjects" data-en="Subjects" data-hi="विषय">Subjects</a><a href="classes.html" data-en="Class 1–12" data-hi="कक्षा 1–12">Class 1–12</a>
+      <a href="index.html#fun" data-en="Fun Zone" data-hi="मस्ती">Fun Zone</a>
+      <a href="index.html#quiz" data-en="Daily Quiz" data-hi="आज का क्विज़">Daily Quiz</a>
+      <a href="index.html#parents" data-en="Parents" data-hi="माता-पिता">Parents</a>
+    </nav>
+    <div class="actions">
+      <button class="lang" id="langBtn" aria-label="Switch language">हिं / EN</button>
+      <button class="btn alt sm" data-open="loginDlg" data-en="Log in" data-hi="लॉग इन">Log in</button>
+      <button class="btn sm" data-open="signupDlg" data-en="Sign up" data-hi="साइन अप">Sign up</button>
+    </div>
+  </div>
+</header><main><section class="phero"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> / Hindi</p><h1 style="text-decoration-color:var(--tang)">Hindi</h1><p class="sub">किसी भी कार्ड पर टैप करो, तस्वीर देखो और सुनो।</p></div></section><section style="padding-top:20px"><div class="wrap"><p style="margin-bottom:26px"><a class="btn" href="matra.html">मात्रा सीखो ▶</a></p><div class="sec"><h2>स्वर (Vowels)</h2><div class="lgrid" id="swar"></div></div>
+<div class="sec"><h2>व्यंजन (Consonants)</h2><div class="lgrid" id="vyan"></div></div>
+</div></section></main><footer>
+  <div class="wrap">
+    <div><strong class="brand">TinyTutor</strong><p>Learning that feels like play.</p></div>
+    <div><a href="index.html#subjects">Subjects</a><a href="index.html#fun">Fun Zone</a><a href="index.html#quiz">Daily Quiz</a></div>
+    <div><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy policy</a><a href="privacy.html">Terms</a></div>
+    <p class="copy">© 2026 TinyTutor. Made for curious kids.</p>
+  </div>
+</footer><!-- SIGN UP (parent) -->
+<dialog id="signupDlg" aria-labelledby="suT">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h2 id="suT">Parent sign up</h2>
+  <!-- BACKEND TODO: POST to /api/auth/register -->
+  <form id="signupForm">
+    <label>Your name<input type="text" name="name" required autocomplete="name"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Mobile (optional)<input type="tel" name="mobile" autocomplete="tel"></label>
+    <label>Password<input type="password" name="password" minlength="8" required autocomplete="new-password"></label>
+    <label class="check"><input type="checkbox" required> I am the parent or guardian and I agree to the Terms and Privacy Policy.</label>
+    <button class="btn" type="submit">Create account</button>
+  </form>
+  <p class="swap">Already have an account? <button data-swap="loginDlg">Log in</button></p>
+</dialog>
+
+<!-- LOGIN (parent) -->
+<dialog id="loginDlg" aria-labelledby="liT">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h2 id="liT">Welcome back</h2>
+  <!-- BACKEND TODO: POST to /api/auth/login -->
+  <form id="loginForm">
+    <label>Email or mobile<input type="text" name="id" required autocomplete="username"></label>
+    <label>Password<input type="password" name="password" required autocomplete="current-password"></label>
+    <p class="swap" style="text-align:right;margin-top:8px"><button type="button">Forgot password?</button></p>
+    <button class="btn" type="submit">Log in</button>
+  </form>
+  <p class="swap">New here? <button data-swap="signupDlg">Create an account</button></p>
+</dialog>
+
+<!-- WHO IS LEARNING (child profile select) -->
+<dialog id="profileDlg" aria-labelledby="pfT">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h2 id="pfT">Who is learning today?</h2>
+  <!-- BACKEND TODO: load child profiles from /api/children -->
+  <div class="profiles">
+    <button class="prof"><span style="background:var(--sun)">🦁</span>Aarav</button>
+    <button class="prof"><span style="background:var(--coral)">🐰</span>Anaya</button>
+    <button class="prof"><span style="background:var(--sky)">＋</span>Add child</button>
+  </div>
+</dialog>
+
+<script>window.LC={"dir": "hindi", "vl": "hi", "vlang": "hi-IN", "note": "इस डिवाइस पर हिंदी आवाज़ नहीं मिली। settings में Hindi text-to-speech जोड़ें।", "prev": "◀ पीछे", "next": "आगे ▶", "listen": "सुनो", "grids": {"s": "swar", "v": "vyan"}};window.LD=[["s", "अ", "अनानास", "🍍", "अ से अनानास", "अनानास एक मीठा और रसीला फल है।", "अ से अनानास।"], ["s", "आ", "आम", "🥭", "आ से आम", "आम को फलों का राजा कहते हैं।", "आ से आम।"], ["s", "इ", "इमारत", "🏢", "इ से इमारत", "इमारत में बहुत सारे कमरे होते हैं।", "इ से इमारत।"], ["s", "ई", "ईंट", "🧱", "ई से ईंट", "ईंटों से घर बनता है।", "ई से ईंट।"], ["s", "उ", "उल्लू", "🦉", "उ से उल्लू", "उल्लू रात में जागता है।", "उ से उल्लू।"], ["s", "ऊ", "ऊँट", "🐪", "ऊ से ऊँट", "ऊँट को रेगिस्तान का जहाज़ कहते हैं।", "ऊ से ऊँट।"], ["s", "ऋ", "ऋषि", "🧘", "ऋ से ऋषि", "ऋषि शांति से बैठकर ध्यान करते हैं।", "ऋ से ऋषि।"], ["s", "ए", "एक", "1️⃣", "ए से एक", "एक के बाद दो आता है।", "ए से एक।"], ["s", "ऐ", "ऐनक", "👓", "ऐ से ऐनक", "ऐनक लगाने से साफ़ दिखता है।", "ऐ से ऐनक।"], ["s", "ओ", "ओस", "💧", "ओ से ओस", "सुबह घास पर ओस की बूँदें चमकती हैं।", "ओ से ओस।"], ["s", "औ", "औज़ार", "🔧", "औ से औज़ार", "औज़ार से हम चीज़ें बनाते और ठीक करते हैं।", "औ से औज़ार।"], ["s", "अं", "अंगूर", "🍇", "अं से अंगूर", "अंगूर छोटे और रसीले होते हैं।", "अं से अंगूर।"], ["v", "क", "कबूतर", "🕊️", "क से कबूतर", "कबूतर शांति का प्रतीक है।", "क से कबूतर।"], ["v", "ख", "खरगोश", "🐰", "ख से खरगोश", "खरगोश गाजर खाता है और फुदकता है।", "ख से खरगोश।"], ["v", "ग", "गमला", "🪴", "ग से गमला", "गमले में हम पौधा लगाते हैं।", "ग से गमला।"], ["v", "घ", "घर", "🏠", "घ से घर", "घर में हमारा परिवार रहता है।", "घ से घर।"], ["v", "च", "चम्मच", "🥄", "च से चम्मच", "चम्मच से हम खाना खाते हैं।", "च से चम्मच।"], ["v", "छ", "छतरी", "☂️", "छ से छतरी", "बारिश में छतरी हमें भीगने से बचाती है।", "छ से छतरी।"], ["v", "ज", "जहाज़", "🚢", "ज से जहाज़", "जहाज़ समुद्र में चलता है।", "ज से जहाज़।"], ["v", "झ", "झंडा", "🇮🇳", "झ से झंडा", "हमारे झंडे में तीन रंग हैं।", "झ से झंडा।"], ["v", "ट", "टमाटर", "🍅", "ट से टमाटर", "टमाटर लाल और रसीला होता है।", "ट से टमाटर।"], ["v", "ठ", "ठंडा", "🧊", "ठ से ठंडा", "बर्फ़ बहुत ठंडी होती है।", "ठ से ठंडा।"], ["v", "ड", "डाकिया", "📮", "ड से डाकिया", "डाकिया हमारी चिट्ठियाँ लाता है।", "ड से डाकिया।"], ["v", "ढ", "ढोल", "🥁", "ढ से ढोल", "ढोल बजाने पर ढम ढम आवाज़ आती है।", "ढ से ढोल।"], ["v", "त", "तरबूज़", "🍉", "त से तरबूज़", "तरबूज़ गर्मी में खाया जाता है।", "त से तरबूज़।"], ["v", "थ", "थैला", "👜", "थ से थैला", "थैले में हम सामान रखते हैं।", "थ से थैला।"], ["v", "द", "दरवाज़ा", "🚪", "द से दरवाज़ा", "दरवाज़ा खोलकर हम अंदर जाते हैं।", "द से दरवाज़ा।"], ["v", "ध", "धनुष", "🏹", "ध से धनुष", "धनुष से तीर चलाया जाता है।", "ध से धनुष।"], ["v", "न", "नल", "🚰", "न से नल", "नल से पानी आता है, पानी बचाओ।", "न से नल।"], ["v", "प", "पतंग", "🪁", "प से पतंग", "पतंग हवा में ऊँची उड़ती है।", "प से पतंग।"], ["v", "फ", "फूल", "🌸", "फ से फूल", "फूल सुंदर और खुशबूदार होते हैं।", "फ से फूल।"], ["v", "ब", "बतख", "🦆", "ब से बतख", "बतख पानी में तैरती है।", "ब से बतख।"], ["v", "भ", "भालू", "🐻", "भ से भालू", "भालू को शहद बहुत पसंद है।", "भ से भालू।"], ["v", "म", "मछली", "🐟", "म से मछली", "मछली पानी में रहती है।", "म से मछली।"], ["v", "य", "यान", "🚀", "य से यान", "अंतरिक्ष यान आसमान के पार जाता है।", "य से यान।"], ["v", "र", "रेल", "🚆", "र से रेल", "रेल पटरी पर चलती है।", "र से रेल।"], ["v", "ल", "लड़का", "👦", "ल से लड़का", "लड़का स्कूल जाता है।", "ल से लड़का।"], ["v", "व", "वर्षा", "🌧️", "व से वर्षा", "वर्षा में पानी बरसता है।", "व से वर्षा।"], ["v", "श", "शेर", "🦁", "श से शेर", "शेर जंगल का राजा है।", "श से शेर।"], ["v", "ष", "षट्कोण", "⬡", "ष से षट्कोण", "षट्कोण की छह भुजाएँ होती हैं।", "ष से षट्कोण।"], ["v", "स", "सेब", "🍎", "स से सेब", "सेब खाना सेहत के लिए अच्छा है।", "स से सेब।"], ["v", "ह", "हाथी", "🐘", "ह से हाथी", "हाथी की लंबी सूँड़ होती है।", "ह से हाथी।"]];</script><script src="lesson.js"></script><script src="script.js"></script></body></html>

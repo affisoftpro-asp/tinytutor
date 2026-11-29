@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TinyTutor | Learn, Play, Grow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#top"><i>T</i> TinyTutor</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#subjects" data-en="Subjects" data-hi="विषय">Subjects</a><a href="classes.html" data-en="Class 1–12" data-hi="कक्षा 1–12">Class 1–12</a>
+      <a href="#fun" data-en="Fun Zone" data-hi="मस्ती">Fun Zone</a>
+      <a href="#quiz" data-en="Daily Quiz" data-hi="आज का क्विज़">Daily Quiz</a>
+      <a href="#parents" data-en="Parents" data-hi="माता-पिता">Parents</a>
+    </nav>
+    <div class="actions">
+      <button class="lang" id="langBtn" aria-label="Switch language">हिं / EN</button>
+      <button class="btn alt sm" data-open="loginDlg" data-en="Log in" data-hi="लॉग इन">Log in</button>
+      <button class="btn sm" data-open="signupDlg" data-en="Sign up" data-hi="साइन अप">Sign up</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1 data-en="Learn something new today!" data-hi="आज कुछ नया सीखो!">Learn something new today!</h1>
+        <p data-en="Hindi, English, Maths, Science and more, with rhymes, games and quizzes for ages 2 to 8." data-hi="हिंदी, इंग्लिश, गणित, विज्ञान और बहुत कुछ, कविताओं, खेलों और क्विज़ के साथ।">Hindi, English, Maths, Science and more, with rhymes, games and quizzes for ages 2 to 8.</p>
+        <div class="cta">
+          <a class="btn" href="#subjects" data-en="Start learning" data-hi="सीखना शुरू करो">Start learning</a>
+          <a class="btn alt" href="#fun" data-en="Go to Fun Zone" data-hi="मस्ती करो">Go to Fun Zone</a><a class="btn coral" href="classes.html">Class 1–12 Learning</a>
+        </div>
+      </div>
+      <div class="blocks" aria-hidden="true">
+        <div class="blk">A</div><div class="blk">अ</div><div class="blk">1</div>
+        <div class="blk">B</div><div class="blk">क</div><div class="blk">2</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBJECTS -->
+  <section id="subjects">
+    <div class="wrap">
+      <h2 data-en="Pick a subject" data-hi="विषय चुनो">Pick a subject</h2>
+      <p class="sub" data-en="Every subject has videos, practice, a quiz and a worksheet." data-hi="हर विषय में वीडियो, अभ्यास, क्विज़ और वर्कशीट हैं।">Every subject has videos, practice, a quiz and a worksheet.</p>
+      <div class="chips" role="group" aria-label="Age group">
+        <button class="chip" aria-pressed="true" data-age="all">All ages</button>
+        <button class="chip" aria-pressed="false" data-age="2-4">2–4 years</button>
+        <button class="chip" aria-pressed="false" data-age="4-6">4–6 years</button>
+        <button class="chip" aria-pressed="false" data-age="6-8">6–8 years</button>
+      </div>
+      <div class="grid" id="subjGrid">
+        <a class="card c-hi" href="hindi.html" data-ages="2-4 4-6 6-8"><div class="ico">अ</div><h3>Hindi</h3><p>Varnamala, matra, shabd, kahani</p><small>Ages 2–8</small></a>
+        <a class="card c-en" href="english.html" data-ages="2-4 4-6 6-8"><div class="ico">Aa</div><h3>English</h3><p>ABCD, phonics, spelling, grammar</p><small>Ages 2–8</small></a>
+        <a class="card c-ma" href="maths.html" data-ages="2-4 4-6 6-8"><div class="ico">123</div><h3>Maths</h3><p>Counting, add, subtract, tables</p><small>Ages 2–8</small></a>
+        <a class="card c-sc" href="science.html" data-ages="4-6 6-8"><div class="ico">🔬</div><h3>Science</h3><p>Animals, plants, body, space</p><small>Ages 4–8</small></a>
+        <a class="card c-ev" href="evs.html" data-ages="4-6 6-8"><div class="ico">🌳</div><h3>EVS</h3><p>Family, water, weather, nature</p><small>Ages 4–8</small></a>
+        <a class="card c-gk dark" href="gk.html" data-ages="6-8"><div class="ico">💡</div><h3>GK</h3><p>Fun facts, India, world, moral stories</p><small>Ages 6–8</small></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUN ZONE -->
+  <section class="fun" id="fun">
+    <div class="wrap">
+      <h2 data-en="Fun Zone" data-hi="मस्ती ज़ोन">Fun Zone</h2>
+      <p class="sub" data-en="Play, watch, draw and sing." data-hi="खेलो, देखो, रंग भरो और गाओ।">Play, watch, draw and sing.</p>
+      <div class="fun-row">
+        <a href="rhymes.html"><span>🎵</span>Rhymes &amp; Stories</a>
+        <a href="drawing.html"><span>🎨</span>Drawing &amp; Coloring</a>
+        <a href="games.html"><span>🧩</span>Games &amp; Puzzles</a>
+        <a href="videos.html"><span>🎬</span>Animated Videos</a>
+        <a href="quiz.html"><span>⭐</span>Quiz &amp; Activities</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ + PROGRESS -->
+  <section id="quiz">
+    <div class="wrap two">
+      <div class="panel">
+        <h3 data-en="Quiz of the day" data-hi="आज का क्विज़">Quiz of the day</h3>
+        <p><strong>What is 4 + 3?</strong></p>
+        <div class="opts" id="opts">
+          <button class="opt" data-v="6">6</button>
+          <button class="opt" data-v="7">7</button>
+          <button class="opt" data-v="8">8</button>
+          <button class="opt" data-v="9">9</button>
+        </div>
+        <p id="qmsg" role="status"></p>
+      </div>
+      <div class="panel">
+        <h3 data-en="My progress" data-hi="मेरी प्रगति">My progress</h3>
+        <div class="stars" aria-label="3 of 5 stars">★★★☆☆</div>
+        <div class="progress" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><b></b></div>
+        <p>3 of 5 activities done today. Log in to save stars and badges.</p>
+        <button class="btn coral sm" style="margin-top:16px" data-open="signupDlg">Create free account</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARENTS -->
+  <section class="parents" id="parents" style="background:var(--paper);border-top:3px solid var(--ink)">
+    <div class="wrap">
+      <div class="pcard"><h3>Safe by design</h3><p>No ads, no chat, no outside links inside the kids area.</p></div>
+      <div class="pcard"><h3>One account, many kids</h3><p>Parents sign up once and add a profile for each child.</p></div>
+      <div class="pcard"><h3>Track progress</h3><p>See scores, time spent and subjects in the parent dashboard.</p></div>
+      <div class="pcard"><h3>Printable worksheets</h3><p>Download practice sheets for every topic.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong class="brand">TinyTutor</strong><p>Learning that feels like play.</p></div>
+    <div><a href="#subjects">Subjects</a><a href="#fun">Fun Zone</a><a href="#quiz">Daily Quiz</a></div>
+    <div><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy policy</a><a href="privacy.html">Terms</a></div>
+    <p class="copy">© 2026 TinyTutor. Made for curious kids.</p>
+  </div>
+</footer>
+
+<!-- SIGN UP (parent) -->
+<dialog id="signupDlg" aria-labelledby="suT">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h2 id="suT">Parent sign up</h2>
+  <!-- BACKEND TODO: POST to /api/auth/register -->
+  <form id="signupForm">
+    <label>Your name<input type="text" name="name" required autocomplete="name"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Mobile (optional)<input type="tel" name="mobile" autocomplete="tel"></label>
+    <label>Password<input type="password" name="password" minlength="8" required autocomplete="new-password"></label>
+    <label class="check"><input type="checkbox" required> I am the parent or guardian and I agree to the Terms and Privacy Policy.</label>
+    <button class="btn" type="submit">Create account</button>
+  </form>
+  <p class="swap">Already have an account? <button data-swap="loginDlg">Log in</button></p>
+</dialog>
+
+<!-- LOGIN (parent) -->
+<dialog id="loginDlg" aria-labelledby="liT">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h2 id="liT">Welcome back</h2>
+  <!-- BACKEND TODO: POST to /api/auth/login -->
+  <form id="loginForm">
+    <label>Email or mobile<input type="text" name="id" required autocomplete="username"></label>
+    <label>Password<input type="password" name="password" required autocomplete="current-password"></label>
+    <p class="swap" style="text-align:right;margin-top:8px"><button type="button">Forgot password?</button></p>
+    <button class="btn" type="submit">Log in</button>
+  </form>
+  <p class="swap">New here? <button data-swap="signupDlg">Create an account</button></p>
+</dialog>
+
+<!-- WHO IS LEARNING (child profile select) -->
+<dialog id="profileDlg" aria-labelledby="pfT">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h2 id="pfT">Who is learning today?</h2>
+  <!-- BACKEND TODO: load child profiles from /api/children -->
+  <div class="profiles">
+    <button class="prof"><span style="background:var(--sun)">🦁</span>Aarav</button>
+    <button class="prof"><span style="background:var(--coral)">🐰</span>Anaya</button>
+    <button class="prof"><span style="background:var(--sky)">＋</span>Add child</button>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
